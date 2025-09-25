@@ -95,7 +95,7 @@ function Student() {
       </header>
 
       <div className=" col-start-1 col-end-2 row-start-1 row-end-4 p-3">
-        <aside className=" mt-5.5 rounded-2xl bg-gradient-to-br from-purple-600 to-indigo-300 text-white flex flex-col justify-between gap-8 shadow-2xl">
+        <aside className="  rounded-2xl bg-gradient-to-br from-purple-600 to-indigo-300 text-white flex flex-col justify-between gap-8 shadow-2xl h-[95%]">
           <div className="pt-4 border-b border-indigo-500/50 ">
             <img
               src="https://cdn.dribbble.com/userupload/6430564/file/original-bf1d2edd10edc8ed657b9def15eabacf.jpg?resize=1024x764&vertical=center"

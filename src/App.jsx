@@ -1,13 +1,17 @@
 
 import './App.css'
-import Login from './components/Login'
+
+
+import Student from './components/Student Dashboard/Student.jsx'
+
 
 function App() {
   
 
   return (
     <>
-      <Login/>
+  
+<Student/>
     </>
   )
 }
